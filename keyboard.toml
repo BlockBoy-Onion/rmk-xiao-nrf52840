@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2024 HaoboGu
+# Copyright (c) 2026 OnionOfficial
+
 [keyboard]
 name = "rmk-xiao-nrf52840"
 product_name = "rmk-xiao-nrf52840"

@@ -1,5 +1,18 @@
 # RMK 
 
+This repository contains RMK keyboard firmware configured for the Seeed Studio XIAO nRF52840 development board.
+
+The configuration in [`keyboard.toml`](keyboard.toml) adjusts the board-specific pins:
+
+- Matrix: row pins `P1_15`, `P1_14`, `P1_13`, `P1_12`; column pins `P0_04`, `P0_05`, `P1_11`
+- RGB status LEDs: red `P0_26`, green `P0_30`, blue `P0_06`
+- Battery sensing: ADC input `P0_31`, with divider values `510 / 1510`
+- Charging status: `P0_17`, configured as low-active
+- Battery-sense enable: `P0_14`, held low
+- Battery charging current: `P0_13`, held low for 100 mA fast charging
+- nRF52840 DC/DC mode: `dcdc_reg0 = false`, `dcdc_reg1 = true`
+- Persistent storage: 128 KiB at flash address `0xA0000` (`32` sectors), reserved for keymap, BLE bonds, Vial state, and other persistent settings. It is fixed at this address to keep settings stable when RMK is upgraded and to avoid overlap with application code or the bootloader
+
 RMK is a feature-rich and easy-to-use keyboard firmware.
 
 ## uf2 support
