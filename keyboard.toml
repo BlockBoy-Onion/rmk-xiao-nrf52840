@@ -3,8 +3,8 @@
 # Copyright (c) 2026 OnionOfficial
 
 [keyboard]
-name = "rmk-xiao-nrf52840"
-product_name = "rmk-xiao-nrf52840"
+name = "rmk-xiao"
+product_name = "rmk-xiao"
 vendor_id = 0x4c4b
 product_id = 0x4643
 manufacturer = "RMK"
@@ -46,18 +46,18 @@ MO(1)  Kc0    MO(2)
 
 [[keymap.layer]] # layer 1
 keys = """
-A  B  C
-D  E  F
-G  H  I
-No J  No
+User0  User5  C
+User1  User6  F
+User2  H      I
+No     J      No
 """
 
 [[keymap.layer]] # layer 2
 keys = """
-K  L  M
-N  O  P
-Q  R  S
-No T  No
+K   L   M
+N   O   P
+Q   R   S
+No  T   No
 """
 
 [light]
